@@ -27,6 +27,12 @@ func TestADeeperParcelGoesInAMediumLocker(t *testing.T) {
 	}
 }
 
+func TestABulkyParcelGoesInALargeLocker(t *testing.T) {
+	if got, want := quote(t, lockers.Dimensions{WidthCm: 35, HeightCm: 30, DepthCm: 50}), "Large locker: £5.49"; got != want {
+		t.Errorf("Quote = %q, want %q", got, want)
+	}
+}
+
 func TestAParcelExactlyTheSizeOfALockerFits(t *testing.T) {
 	if got, want := quote(t, lockers.Dimensions{WidthCm: 40, HeightCm: 10, DepthCm: 60}), "Small locker: £2.99"; got != want {
 		t.Errorf("Quote = %q, want %q", got, want)

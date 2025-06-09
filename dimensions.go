@@ -7,6 +7,7 @@ type Dimensions struct {
 var maxDimensions = map[string]Dimensions{
 	"S": {WidthCm: 40, HeightCm: 10, DepthCm: 60},
 	"M": {WidthCm: 40, HeightCm: 20, DepthCm: 60},
+	"L": {WidthCm: 40, HeightCm: 40, DepthCm: 60},
 }
 
 func Fits(size string, parcel Dimensions) bool {

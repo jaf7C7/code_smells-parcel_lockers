@@ -5,6 +5,7 @@ import "fmt"
 var labels = map[string]string{
 	"S": "Small",
 	"M": "Medium",
+	"L": "Large",
 }
 
 func Quote(parcel Dimensions) (string, error) {
