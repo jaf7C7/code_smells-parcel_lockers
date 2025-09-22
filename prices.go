@@ -3,9 +3,10 @@ package lockers
 import "fmt"
 
 var pricePence = map[string]int{
-	"S": 299,
-	"M": 399,
-	"L": 549,
+	"XS": 199,
+	"S":  299,
+	"M":  399,
+	"L":  549,
 }
 
 func Price(size string) (int, error) {

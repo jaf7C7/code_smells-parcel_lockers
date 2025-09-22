@@ -15,6 +15,12 @@ func quote(t *testing.T, parcel lockers.Dimensions) string {
 	return got
 }
 
+func TestALetterSizedParcelGoesInAnExtraSmallLocker(t *testing.T) {
+	if got, want := quote(t, lockers.Dimensions{WidthCm: 22, HeightCm: 3, DepthCm: 31}), "Extra small locker: £1.99"; got != want {
+		t.Errorf("Quote = %q, want %q", got, want)
+	}
+}
+
 func TestAFlatParcelGoesInASmallLocker(t *testing.T) {
 	if got, want := quote(t, lockers.Dimensions{WidthCm: 30, HeightCm: 8, DepthCm: 40}), "Small locker: £2.99"; got != want {
 		t.Errorf("Quote = %q, want %q", got, want)
