@@ -1,0 +1,11 @@
+--- a/dimensions.go
++++ b/dimensions.go
+@@ -14,7 +14,7 @@
+ func Fits(size string, parcel Dimensions) bool {
+ 	limit := maxDimensions[size]
+ 	return parcel.WidthCm <= limit.WidthCm &&
+-		parcel.HeightCm <= limit.HeightCm &&
++		parcel.HeightCm < limit.HeightCm &&
+ 		parcel.DepthCm <= limit.DepthCm
+ }
+ 

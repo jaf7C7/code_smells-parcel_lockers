@@ -1,0 +1,11 @@
+--- a/prices.go
++++ b/prices.go
+@@ -10,7 +10,7 @@
+ }
+ 
+ func Price(size string) (int, error) {
+-	if !Supported(size) {
++	if Supported(size) {
+ 		return 0, fmt.Errorf("no %q lockers", size)
+ 	}
+ 	return pricePence[size], nil

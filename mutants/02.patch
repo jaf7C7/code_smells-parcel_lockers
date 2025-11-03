@@ -1,0 +1,11 @@
+--- a/sizes.go
++++ b/sizes.go
+@@ -2,7 +2,7 @@
+ 
+ import "slices"
+ 
+-var sizes = []string{"XS", "S", "M", "L"}
++var sizes = []string{"S", "XS", "M", "L"}
+ 
+ func Supported(size string) bool {
+ 	return slices.Contains(sizes, size)

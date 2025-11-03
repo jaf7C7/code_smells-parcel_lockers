@@ -1,0 +1,11 @@
+--- a/labels.go
++++ b/labels.go
+@@ -6,7 +6,7 @@
+ 	"XS": "Extra small",
+ 	"S":  "Small",
+ 	"M":  "Medium",
+-	"L":  "Large",
++	"L":  "Big",
+ }
+ 
+ func Quote(parcel Dimensions) (string, error) {

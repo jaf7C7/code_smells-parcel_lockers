@@ -1,0 +1,11 @@
+--- a/prices.go
++++ b/prices.go
+@@ -5,7 +5,7 @@
+ var pricePence = map[string]int{
+ 	"XS": 199,
+ 	"S":  299,
+-	"M":  399,
++	"M":  349,
+ 	"L":  549,
+ }
+ 

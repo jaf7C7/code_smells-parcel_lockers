@@ -1,0 +1,9 @@
+--- a/labels.go
++++ b/labels.go
+@@ -19,5 +19,5 @@
+ 	if err != nil {
+ 		return "", err
+ 	}
+-	return fmt.Sprintf("%s locker: £%d.%02d", labels[size], pence/100, pence%100), nil
++	return fmt.Sprintf("%s locker: £%d.%02d", labels[size], pence/100, pence%10), nil
+ }
